@@ -1,0 +1,52 @@
+/*
+Theme Name: OceanWP Child Theme
+Theme URI: https://oceanwp.org/
+Description: OceanWP WordPress theme. Sample child theme.
+Author: OceanWP
+Author URI: https://oceanwp.org/
+Template: oceanwp
+Version: 1.0
+*/
+
+/* Parent stylesheet should be loaded from functions.php not using @import */
+
+/* Página do mapa – ajuste o ID desta página se quiser ainda mais escopo */
+.page-template-page-mapa .map-container svg {
+    width: 100%;
+    height: auto;
+}
+/*scrool atualizado*/
+.map-container { width:100%; max-width:100%; overflow-x:auto; overflow-y:visible; }
+.map-container svg { width:100%; height:auto; display:block; }
+
+/* Interação */
+.page-template-page-mapa .map-container a path {
+    transition: fill .2s ease-in-out;
+}
+.page-template-page-mapa .map-container a:hover path {
+    fill: #BD5D0C !important;
+}
+
+/* Container */
+.page-template-page-mapa .map-container {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Remove cabeçalho duplicado dentro do conteúdo */
+.entry-content header#site-header,
+.entry-content .site-header,
+.entry-content #site-header-inner,
+.entry-content #site-navigation-wrap,
+.entry-content #mobile-dropdown,
+.entry-content .oceanwp-mobile-menu,
+.entry-content .top-bar-wrap {
+  display: none !important;
+}
+/* Página do mapa */
+.page-template-page-mapa .map-container { width:100%; max-width:100%; overflow-x:auto; overflow-y:visible; }
+.page-template-page-mapa .map-container svg { display:block; width:100%; height:auto; }
+.page-template-page-mapa .map-container a path { transition: fill .2s ease-in-out; }
+.page-template-page-mapa .map-container a:hover path { fill:#8BD50C !important; }
+

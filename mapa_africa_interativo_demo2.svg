@@ -1,0 +1,374 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Camada_1" data-name="Camada 1" viewBox="0 0 1200 1230">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #7ac55d;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-46, .cls-47, .cls-48, .cls-49, .cls-50 {
+        stroke: #000;
+      }
+
+      .cls-2 {
+        fill: #14d041;
+      }
+
+      .cls-3 {
+        fill: #3cbb55;
+      }
+
+      .cls-51 {
+        letter-spacing: 0em;
+      }
+
+      .cls-4 {
+        fill: #3fb01e;
+      }
+
+      .cls-5 {
+        fill: #73e55b;
+      }
+
+      .cls-52 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        fill: #5be575;
+      }
+
+      .cls-53 {
+        letter-spacing: 0em;
+      }
+
+      .cls-7 {
+        fill: #5be55c;
+      }
+
+      .cls-8 {
+        fill: #70a55b;
+      }
+
+      .cls-9 {
+        fill: #5ba560;
+      }
+
+      .cls-10 {
+        fill: #36da59;
+      }
+
+      .cls-11 {
+        fill: #3cd014;
+      }
+
+      .cls-12 {
+        fill: #3cbb4a;
+      }
+
+      .cls-13 {
+        fill: #32b01e;
+      }
+
+      .cls-14 {
+        fill: #36da4a;
+      }
+
+      .cls-15 {
+        fill: #36da68;
+      }
+
+      .cls-16 {
+        fill: #5ba567;
+      }
+
+      .cls-17 {
+        fill: #3cbb61;
+      }
+
+      .cls-18 {
+        fill: #4cb01e;
+      }
+
+      .cls-19 {
+        fill: #3cbb3f;
+      }
+
+      .cls-20 {
+        fill: #1eb025;
+      }
+
+      .cls-54 {
+        letter-spacing: 0em;
+      }
+
+      .cls-21 {
+        fill: url(#Gradiente_sem_nome_26-2);
+      }
+
+      .cls-22 {
+        fill: #4dd014;
+      }
+
+      .cls-23 {
+        fill: url(#Gradiente_sem_nome_26);
+      }
+
+      .cls-24 {
+        fill: #14d030;
+      }
+
+      .cls-25 {
+        fill: #36da3b;
+      }
+
+      .cls-26 {
+        fill: #14d052;
+      }
+
+      .cls-27 {
+        fill: #6cda36;
+      }
+
+      .cls-55 {
+        letter-spacing: 0em;
+      }
+
+      .cls-56 {
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+        font-size: 24px;
+      }
+
+      .cls-28 {
+        fill: #5ec55d;
+      }
+
+      .cls-57 {
+        letter-spacing: 0em;
+      }
+
+      .cls-29 {
+        fill: url(#Gradiente_sem_nome_63);
+      }
+
+      .cls-29, .cls-31 {
+        stroke-linecap: round;
+        stroke-width: .5px;
+      }
+
+      .cls-30 {
+        fill: #5be581;
+      }
+
+      .cls-58 {
+        letter-spacing: 0em;
+      }
+
+      .cls-31 {
+        fill: #5ca55b;
+      }
+
+      .cls-32 {
+        fill: #5dda36;
+      }
+
+      .cls-33 {
+        fill: #5cbb3c;
+      }
+
+      .cls-34 {
+        fill: #63a55b;
+      }
+
+      .cls-35 {
+        fill: #71c55d;
+      }
+
+      .cls-36 {
+        fill: url(#Gradiente_sem_nome_52);
+      }
+
+      .cls-59 {
+        letter-spacing: 0em;
+      }
+
+      .cls-37 {
+        fill: #5dc566;
+      }
+
+      .cls-38 {
+        fill: #51bb3c;
+      }
+
+      .cls-39 {
+        fill: #14d01f;
+      }
+
+      .cls-40 {
+        fill: #5be568;
+      }
+
+      .cls-41 {
+        fill: #67bb3c;
+      }
+
+      .cls-42 {
+        fill: #5dc579;
+      }
+
+      .cls-43 {
+        fill: #80e55b;
+      }
+
+      .cls-44 {
+        fill: #4fda36;
+      }
+
+      .cls-45 {
+        fill: #5ba56d;
+      }
+
+      .cls-46 {
+        fill: #1eb04c;
+      }
+
+      .cls-47 {
+        fill: #2bd014;
+      }
+
+      .cls-48 {
+        fill: #5dc56f;
+      }
+
+      .cls-60 {
+        letter-spacing: 0em;
+      }
+
+      .cls-49 {
+        fill: #1eb032;
+      }
+
+      .cls-50 {
+        fill: #6aa55b;
+      }
+    </style>
+    <linearGradient id="Gradiente_sem_nome_52" data-name="Gradiente sem nome 52" x1="867.54" y1="478.57" x2="1120.01" y2="478.57" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a5ff7f"/>
+      <stop offset=".07" stop-color="#9cfb76"/>
+      <stop offset=".71" stop-color="#57dc2f"/>
+      <stop offset="1" stop-color="#3cd014"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_26" data-name="Gradiente sem nome 26" x1="197.53" y1="162.5" x2="512.76" y2="162.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5ba560"/>
+      <stop offset=".66" stop-color="#1b8a42"/>
+      <stop offset="1" stop-color="#007f36"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_63" data-name="Gradiente sem nome 63" x1="509.19" y1="837" x2="717.45" y2="837" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5ba560"/>
+      <stop offset=".52" stop-color="#74b583"/>
+      <stop offset="1" stop-color="#88c39f"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_26-2" data-name="Gradiente sem nome 26" x1="717.84" y1="497.91" x2="960.46" y2="497.91" xlink:href="#Gradiente_sem_nome_26"/>
+  <linearGradient id="grad_0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227747;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC8C;stop-opacity:1"/></linearGradient><linearGradient id="grad_1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227756;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCA0;stop-opacity:1"/></linearGradient><linearGradient id="grad_2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227766;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCB4;stop-opacity:1"/></linearGradient><linearGradient id="grad_3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22773D;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC7F;stop-opacity:1"/></linearGradient><linearGradient id="grad_4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22774C;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC93;stop-opacity:1"/></linearGradient><linearGradient id="grad_5" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22775C;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCA7;stop-opacity:1"/></linearGradient><linearGradient id="grad_6" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22776B;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCBC;stop-opacity:1"/></linearGradient><linearGradient id="grad_7" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227743;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC86;stop-opacity:1"/></linearGradient><linearGradient id="grad_8" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227752;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC9B;stop-opacity:1"/></linearGradient><linearGradient id="grad_9" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227762;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCAF;stop-opacity:1"/></linearGradient><linearGradient id="grad_10" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227739;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC7A;stop-opacity:1"/></linearGradient><linearGradient id="grad_11" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227748;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC8E;stop-opacity:1"/></linearGradient><linearGradient id="grad_12" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227758;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCA2;stop-opacity:1"/></linearGradient><linearGradient id="grad_13" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227767;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCB6;stop-opacity:1"/></linearGradient><linearGradient id="grad_14" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22773E;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC81;stop-opacity:1"/></linearGradient><linearGradient id="grad_15" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22774E;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC95;stop-opacity:1"/></linearGradient><linearGradient id="grad_16" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22775D;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCA9;stop-opacity:1"/></linearGradient><linearGradient id="grad_17" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22776D;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBABC;stop-opacity:1"/></linearGradient><linearGradient id="grad_18" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227744;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC88;stop-opacity:1"/></linearGradient><linearGradient id="grad_19" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227754;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC9C;stop-opacity:1"/></linearGradient><linearGradient id="grad_20" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227763;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCB1;stop-opacity:1"/></linearGradient><linearGradient id="grad_21" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22773A;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC7B;stop-opacity:1"/></linearGradient><linearGradient id="grad_22" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22774A;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC90;stop-opacity:1"/></linearGradient><linearGradient id="grad_23" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227759;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCA4;stop-opacity:1"/></linearGradient><linearGradient id="grad_24" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227769;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCB8;stop-opacity:1"/></linearGradient><linearGradient id="grad_25" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227740;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC83;stop-opacity:1"/></linearGradient><linearGradient id="grad_26" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22774F;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC97;stop-opacity:1"/></linearGradient><linearGradient id="grad_27" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22775F;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCAB;stop-opacity:1"/></linearGradient><linearGradient id="grad_28" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22776E;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EB8BC;stop-opacity:1"/></linearGradient><linearGradient id="grad_29" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227745;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC8A;stop-opacity:1"/></linearGradient><linearGradient id="grad_30" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227755;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC9E;stop-opacity:1"/></linearGradient><linearGradient id="grad_31" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227764;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCB2;stop-opacity:1"/></linearGradient><linearGradient id="grad_32" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22773C;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC7D;stop-opacity:1"/></linearGradient><linearGradient id="grad_33" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22774B;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC91;stop-opacity:1"/></linearGradient><linearGradient id="grad_34" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22775B;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCA6;stop-opacity:1"/></linearGradient><linearGradient id="grad_35" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22776A;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCBA;stop-opacity:1"/></linearGradient><linearGradient id="grad_36" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227741;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC85;stop-opacity:1"/></linearGradient><linearGradient id="grad_37" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227751;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC99;stop-opacity:1"/></linearGradient><linearGradient id="grad_38" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227760;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCAD;stop-opacity:1"/></linearGradient><linearGradient id="grad_39" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227737;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC78;stop-opacity:1"/></linearGradient><linearGradient id="grad_40" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227747;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC8C;stop-opacity:1"/></linearGradient><linearGradient id="grad_41" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227756;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCA0;stop-opacity:1"/></linearGradient><linearGradient id="grad_42" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227766;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCB4;stop-opacity:1"/></linearGradient><linearGradient id="grad_43" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22773D;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC7F;stop-opacity:1"/></linearGradient><linearGradient id="grad_44" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22774C;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC93;stop-opacity:1"/></linearGradient><linearGradient id="grad_45" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22775C;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCA7;stop-opacity:1"/></linearGradient><linearGradient id="grad_46" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#22776B;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCBC;stop-opacity:1"/></linearGradient><linearGradient id="grad_47" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227743;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC86;stop-opacity:1"/></linearGradient><linearGradient id="grad_48" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227752;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBC9B;stop-opacity:1"/></linearGradient><linearGradient id="grad_49" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#227762;stop-opacity:1"/><stop offset="100%" style="stop-color:#4EBCAF;stop-opacity:1"/></linearGradient></defs>
+  <style>
+a:hover path, a:hover polygon, a:hover polyline { filter: brightness(1.15); }
+text.country-label {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  fill: #0b2e17;
+  paint-order: stroke;
+  stroke: #ffffff;
+  stroke-width: 2px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+</style><a xlink:href="https://africaatual.com.br/?s=Benim" data-name="Benim"><title>Benim</title><path id="Benin" class="cls-41" d="M359.36,529.05l-15.31,2.05-7.91-61.99c-1.01-4.73-5.7-6.82-9.29-9.71l1.9-10.13,9.92-7.81,10.34.42,7.6-12.24,17.1,2.74.11,13.56c4.85,5.21,3.97,12.2.31,14.4.33,6.53-.86,11.94-5.19,11.79-2.63,7.06-4.87,15.54-8.61,18.5l-.97,38.43h0Z" style=";cursor:pointer;fill:url(#grad_0);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Burkina%20Faso" data-name="Burkina Faso"><title>Burkina Faso</title><path id="Burkina_Faso" data-name="Burkina Faso" class="cls-27" d="M269.71,474.43c-3.18-.43-4.3-4.71-6.91-7.18-5.13-4.86-14.83-1.25-22.56,3.52-9.41-4.7-10.69-8.94-12.43-12.85,1.88-5.08.6-11.76,3.16-17.16,2.28-4.82,6.25-9.29,13.21-13.11l8.5-17.82c7.3-2.41,13.92-3.33,19.63-5.34,5.49-1.94,10.44-5.1,13.45-9.15,10.88-6.72,24.39-15.34,32.74-13.21-.12,2.74-.13,5.45,1.56,7.83,2.83,1.92,2.23,5.11,1.65,8.29l16.82,22.61,6.41,2.13c.94-1.07,5.51-6.71,7.76,5.73l3.81.82-7.36,12.41-10.43-.55-10.04,7.83-15.11-1.79c-8.68-.15-9.48,1.54-13.18,2.55l-33.53-.96,2.82,25.39h0Z" style=";cursor:pointer;fill:url(#grad_1);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Costa%20do%20Marfim" data-name="Costa do Marfim"><title>Costa do Marfim</title><path id="Elfenbeinkueste" class="cls-18" d="M184.78,561.11l6.4.6,50.85-14.39,18.24,2.04,2.64-10.81c-.55-8.65-7.89-17.49,2.04-25.83.92-6.3.41-13.17,7.2-17.19l-2.32-21.26c-2.8.06-3.96-2.84-5.43-5.36-3.26-5.6-14.18-4.94-24.26,1.95-4.8-3.4-10.4-5.74-12.28-13.03-6.74-2.49-11.99-1.14-16.33,2.56l.79-7.27c-1.06-2.77-4.85-1.97-9.32-.3-1.12.13-.34,1.89.93,4.06-1.64.62-3.27.71-4.91,1.02-1.14,1.4-2.78,2.89-4.6,3.27-4.57-8.01-7.22-6.5-12.66-2.1-1.86,1.51-3.08,5.16-3.84,8.35-.86,3.59.68,7.05,4.6,6.55l-.36,4.84c2.79,1.25,2.19,1.75-.41,4.48-1.18,1.24,3.29,6.9,2.76,8.23l-8.58-1.71c-.23,1.35-.53,3.3-.65,4.8l4.04,1.73-3.15,8.4c.41.66-3.82.23-4.85.38l.06,5.26c4.39,1.18,1.99,11.46-2.13,13.13l6.04,3.79c1.33-1.04,5.06-.13,7.48,6.48,0,0,6.02,3.78,5.89,8.55-.1,3.78-2.66,4.38-3.35,7.31l-.51,11.49h0Z" style=";cursor:pointer;fill:url(#grad_2);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Gâmbia" data-name="Gâmbia"><title>Gâmbia</title><path id="Gambia" class="cls-22" d="M41.5,395.96h18.35c3.96-5.29,9.79-3.56,16.43,1.22l10.6.79,2.34,3-7.67,2.67c-5.25-1.12-9.99-3.14-14.35-5.83-3.07,1.82-6.59,2.91-11.01,2.5l-2,3.34-15.94.67,3.27-8.34Z" style=";cursor:pointer;fill:url(#grad_3);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Gana" data-name="Gana"><title>Gana</title><path id="Ghana" class="cls-8" d="M331.91,534.41c-1.6,2.13-1.8,6.6-6.23,4.02-22,2.67-30.69,12-46.03,18.01l-19.4-7.1,2.64-10.81c-.55-8.65-7.89-17.49,2.04-25.83.92-6.31.41-13.17,7.2-17.19l-5.16-46.53,33.51,1.04c4.46-2.36,9.2-2.71,14-2.69-2.63,5.26-1.23,10.26,5.15,14.95,5.15,21,4.51,41.18,6.12,61.67l6.16,10.47h0Z" style=";cursor:pointer;fill:url(#grad_4);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Guiné" data-name="Guiné"><title>Guiné</title><path id="Guinea" class="cls-1" d="M63.65,444.32c-.58,1.8-.43,2.69,1.91,2.69.94,1.13,4.27-6.86,3.76,1.2l2.97.32c-1.01,4.48,2.04,9.98,4.95,10.97,3.75,1.28,5.82,5.61,7.88,7.53l5.08,9.35c3.5,2.39,8.32.65,15.85-9.51-.82-3.39,3.86-5.19,17.84-4.31,11.45,8.25,14.88,17.88,10.61,28.82,5.12-1.24,7.99-4.73,16.53-2.55,4.26,5.36,6.89,11.28,3.35,19.32,4.71,1.76,6.42,6.94,13-1.78-.45-2,1.18-2.72,3.25-1.18,1.25.93,3.35-.48,5.32,0l3.48-8.96-4.26-1.72.81-4.71,8.71,1.77c-.67-3.21-5.01-7.39-1.79-9.58,1.44-1.48.77-2.64-.69-3.68l.18-4.11c-8.45-1.01-3.63-10.36-.71-15.1l-5.18-4.71-.6-10.36-4.27,3.15-1.6-2.39,5.7-5.22-7.7-5.85c1.27-4.1-.44-9.01-1.84-14.12l-5.42-1.18c.08,2.33-.73,4.1-3.11,4.87-2.03-.61-3.28.69-3.74,3.9l-9.61-3.98-7.63,5.53c.97-2.48-1.51-3.95-3.07-5.8l-4.21,2.83c-3.29,1.11-3.7-.66-3.66-2.88.68-.72,1.52-1.27,1.78-2.41-11.87-1.84-24.3-1.1-35.15-7.63l-3.4-.02-1.48,18.41-9.26.25c-9.05,3.29-13.51,11.73-14.6,12.81h0Z" style=";cursor:pointer;fill:url(#grad_5);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Guiné-Bissau" data-name="Guiné-Bissau"><title>Guiné-Bissau</title><path id="Guinea-Bissau" class="cls-43" d="M37.42,417.46l1.12,3.09c2.33,1.59,6.71-1.55,6.44,6.01,2.12,1.11,4.73-1.13,6.25,3.96,2.6,1.31,9.17-10.9,6.79,7.33l5.84,6.39c3.46-5.4,8.66-10.8,14.05-12.74l9.53-.23,1.6-18.36-24.59-.08c-5,2.43-10.13,3.76-15.58,2.61-3.47,1.24-7.09,1.9-11.45,2.02h0Z" style=";cursor:pointer;fill:url(#grad_6);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Camarões" data-name="Camarões"><title>Camarões</title><path id="Kamerun" class="cls-33" d="M582.95,608.79c-4.48-1.97-9.83-6.43-12.99-4.67l-11.29-4.03-22.59-.21h-35.46l-24.15.27,2.45-18.53-6.35-8.21,2.38-2.91-1.59-2.38-4.23,1.32c-5.23-.65-7.1-4.35-8.33-8.64-2.83-1.06-6.78-.68-6.76-5.39,5.94-10.28,7.23-24.33,18.83-30.04l.4-4.53,16.56-.78c6.18,3.97,4.21,8.53,14.71,7.2,7.27-13.12,12.55-37.24,22.02-38.27,5.73-14.12,7.44-34.15,17.2-42.35,4.81-1.72,8.92-3.76,10.7-6.86,1.04-1.81,1.29-7.66.42-10.33-.62-1.92-1.82-.42-3.71-2.92l-2.84-10.84,2.3-1.86,8.75,7.41c1.24,6.07,4.27,11.69,3.68,18.21-.63,9.49-4.55,10.84,4.91,21.67,1.61,2.68,1.98,5.52,1.63,8.45l-17.63-1.75c-1.97,4.81-6.32,15.74,11.05,19.6l8.19,24.61-15.27,25.4,2.13,18.54c6.44,11.88,13.91,24.25,24.34,33.86l.55,18.96h0Z" style=";cursor:pointer;fill:url(#grad_7);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Libéria" data-name="Libéria"><title>Libéria</title><path id="Liberia" class="cls-32" d="M184.7,561.06l-14.32-5.04-50.47-41.34,15.97-13.37-.28-4.78,7.83-7.56c2.33-1.57,5.16-.48,7.84-.18,6.72,9.79,4.92,14.4,3.09,19.37,3.81.97,6.7,7.32,13.01-1.75-.18-2.52,1.36-2.54,3.96-1.03v4.81c2.05.86,3.56,4.95,1.57,8.69-1.06,1.98-1.78,4.02-4.05,4.42l6.59,4.04c1.87-.32,3.49-1.71,7.43,6.61.85,1.17,10.7,5.3,2.52,15.1l-.69,12.01h0Z" style=";cursor:pointer;fill:url(#grad_8);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Mali" data-name="Mali"><title>Mali</title><path id="Mali" class="cls-4" d="M248.87,206.17l-25.48.69,1.2,147.05,6.72,2.37-4.71,14.38-75.1-4.25-8.64,6.06-4.72-1.74-3.27-9.71-4.29-1.15c-8.46,18.49-9.75,16.34-12.9,19.5.51,1.89-.72,3.7-.11,5.43,1.9,5.42,3.1,10.92.23,13.26,3.91,3.48,8.96,6.26,10.41,11.28.28,6.4-.07,11.34-1.79,13.08-1.71,1.71.32,5.7,3.87,2.71l3.45-2.1c1.13,1.81,3.64,2.79,3.27,5.5l7.6-5.2,9.29,3.86c.94-1.42-.24-3.56,3.37-4.09,1.9.05,3.23-1.3,3.79-4.6l5.1,1.24c1.37,4.8,3.04,9.65,2.16,14.13l7.52,5.68-5.75,5.26,1.59,2.4,4.19-2.79.62,10.06,5.29,4.86c2.17-2.15,5.64-4.87,8.26-3.51,2.47,1.28,3.62,6.31,5.95,4.74,2.44-1.64,2.9-3.18,6.67-3.17,2.85,0-2.44-4.92,1.1-4.81,1.65.05,4.22-1.89,7.06-1.14,2.73.72-.66,10.88,1.34,8.7,4.96-5.41,14.83-3.31,15.79-2.1,2.76-9.9-2.64-19.03,16.33-30.46l8.37-17.63c11.16-4.68,23.14-2.55,33.4-14.73,12.9-8.62,25.79-15.1,32.76-13.17h13.02s7.32-6.23,7.32-6.23l35.03.44c.89-1.72,1.38-2.98,6.21-5.36.04-4.23,3.83-4.46,6.47-5.79l1.38-51.91-13.15,1.9c-5.19-3.38-.83-4.45-.78-11.96-2.96-6.67-6.73-7.67-10.42-7.01-3.25.58-4.71-4.03-6.41-3.68-2.93.6-6.15-2.22-8.1-6.36-.66-1.41-2.48-2.05-3.71-2.9-2.73-1.88-5.22-3.32-4.52-6.24,0,0-62.55-47.77-92.28-70.76h0Z" style=";cursor:pointer;fill:url(#grad_9);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Níger" data-name="Níger"><title>Níger</title><path id="Niger" class="cls-11" d="M388.21,313.34l-1.43,51.95c-2.3,1.33-5.49-.03-6.36,5.58-2.55,1.48-5.7,2.52-6.27,5.49l-35.11-.34-7.13,5.99-13.28.07c-.38,2.86-.32,6.44,1.95,8.21,2.01,1.57,1.71,4.88,1.2,7.79l16.8,22.41,6.09,2.28c3.38-2.96,6.46-3.83,7.99,6.13l20.8,2.95c1.45-3.33,1.1-7.94,4.87-9.61,5.66-3.2,4.73-8.8,6.75-13.32,4.62-2.2,1.67-5.34,26.08-5.11,6.31,3.97,12.41,5.3,19.05,13.28l4.9.2c.14-1.67,5.08-5.11,8.1-5.69,3.27-1.78,9.09,1.32,16.84,8.12l13.81,1.24,13.26-9.51,23.18-.6c3.5,1.37,6.09,4.49,11.25,3.2,3.71-4.17,10.79-8.15,18.94-11.59-1.26-3.69-2.69-7.29-1.51-12.03,1.99-1.67,4.43-1.93,4.67-8.15l28.01-31.08,5.19-49.56,3.96-9.96c-8.01-3.28-13.49-6.39-15.25-17.44-.96-6.02.41-13.79-.19-25.03l-4.99.85c-2.74-3.22-5.39-6.68-8.89-7.86l-39.27-1.43-99.48,65.59-24.51,6.96h0Z" style=";cursor:pointer;fill:url(#grad_10);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Nigéria" data-name="Nigéria"><title>Nigéria</title><path id="Nigeria" class="cls-50" d="M454,555.61l-3.36-.16-1.1,5.89c-5.77.14-11.53-.47-17.3-2.58-13.77,8.58-24.68,7.17-30.31-12.62-4.28-11.05-11.21-14.63-18.54-17.07l-23.97.14,1.05-38.25c3.8-4.84,6.17-11.6,8.31-18.66,6.41-1.58,5.04-7.21,5.33-11.98,6.41-4.24,2.21-10.9-.43-15.36l.41-12.44c.55-3.53-.26-7.35,4.8-10.58,1.97-2.42,3.94-1.24,5.91-13.09,3.51-2.7,7.22-5.36,26.14-4.75,6.61,3.46,15.03,6.26,19.62,13.39l4.26-.2c2.75-1.93,3.6-5.35,8.59-5.53,2.85-.06,3.02-2.8,16.53,7.81l14.09,1.32,13.08-9.43,23.45-.46c3.42,1.43,6.23,4.55,10.66,3.19,5.86-5.84,12.97-8.86,19.66-11.67,2.67,4.28,6.39,8.47,9.73,11.14l-2.23,1.78,2.82,11.35c1.31.99,3.7,1.34,3.76,3.08,2.52,11.13-3.72,14.57-11.1,17.03-9.39,7.31-11.75,27.37-17.15,41.92-10.49,3.1-13.99,22.51-22.01,38.46-7.74,1.51-9.7-2.26-14.56-7.5l-16.87,1.09-.44,4.51c-10.77,5.62-13.25,18.38-18.82,30.25h0Z" style=";cursor:pointer;fill:url(#grad_11);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Senegal" data-name="Senegal"><title>Senegal</title><path id="Senegal" class="cls-35" d="M51.15,344.04c-2.99,5.14-5.02,7.82-5.11,11.99-.2,9.54-9.72,12.58-14.48,19.51,4.43,6.46,9.26,12.81,10.01,20.35h18.35c3.96-5.29,9.79-3.56,16.43,1.22l10.6.79,2.33,3-7.67,2.67c-5.25-1.12-9.99-3.14-14.35-5.83-3.07,1.82-6.59,2.91-11.01,2.5l-2,3.34-16.01.67c-.94,4.34-1.81,8.67-1,13.01,3.85-.36,7.61.21,11.67-1.99,5.47,1.4,10.67.18,15.69-2.68l27.68.33c10.4,5.95,23.37,6.56,35.38,7.34.57-6.27,4.07-12.5-9.59-22.02,2.1-2.7,1.31-8.9-.52-13.39-1.04-2.54.95-3.33,0-6.04-1.3-.72-2.86-2.77-5.05-4.83-2.44-2.31-7.41-8.94-7.41-8.94-2.9-8.71-6.65-12.28-6.65-12.28-8.92,1.46-14.42-8.58-14.42-8.58-7.61-2.06-11.59-.54-14.9-.37-8.65.45-10.41,1.52-17.98.23h0Z" style=";cursor:pointer;fill:url(#grad_12);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Serra%20Leoa" data-name="Serra Leoa"><title>Serra Leoa</title><path id="Sierra_Leone" data-name="Sierra Leone" class="cls-5" d="M119.88,514.76l-13.13-6.67c-1.46-4.06-5.51-6.28-9.64-8.44.39-5.74-3.42-7.05-5.96-9.12l-.87-13.7c5.76,2.24,10.85-3.57,15.87-10.04-1.25-5.05,10.18-4.53,17.81-4.38,7.6,6.62,15.56,12.97,10.66,29.06,3.25-1.23,6.32-2.64,9.93-3.51l-9.05,8.47.29,4.82-15.92,13.51h0Z" style=";cursor:pointer;fill:url(#grad_13);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Togo" data-name="Togo"><title>Togo</title><path id="Togo" class="cls-38" d="M331.88,534.46l11.92-3.44-7.91-61.99c-1.01-4.73-5.7-6.82-9.29-9.71l1.9-10.13-14.05-1.82c-2.63,5.26-1.23,10.26,5.15,14.95,5.15,21,4.51,41.18,6.12,61.67l6.16,10.47h0Z" style=";cursor:pointer;fill:url(#grad_14);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Mauritânia" data-name="Mauritânia"><title>Mauritânia</title><path id="Mauretanien" class="cls-44" d="M116.5,262.64c2.05-14.7-7.08-35.35,21.47-35.94l5.99-44.43,50.92,4.49,2.76-19.96,51.32,39.4-25.56.62,1.3,147.16,6.47,2.31-4.36,14.29-75.33-4.15-8.59,6.07-4.63-1.52-3.27-9.98-4.55-1.13s-8.31,20.51-13.6,18.43c0,0-2.35-2.55-5.02-5.31-2.35-2.42-4.9-4.82-6.72-8.24-2.52-4.76-4.27-12.39-7.74-11.84-7.39,1.16-13.03-8.64-13.03-8.64,0,0-8.61-2.39-14.79-.67-7.98,2.22-16.99-.08-18.6.96l7.33-20.35.75-23.72-4.46-7.13c2.38-4.22,9.67-8.11,4.91-20.73-.54-1.44-3.14-.67-3.14-.67l-3.08-9.28,3.78-3.79,59.5,3.74h0Z" style=";cursor:pointer;fill:url(#grad_15);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Chade" data-name="Chade"><title>Chade</title><path id="Tschad" class="cls-13" d="M712.36,307.76l-130.18-64.11-17.24,5.21c1.18,10.18.31,18.07.49,24.3.27,9.14,6.63,15.55,15.35,18.64l-3.86,9.39-5.55,50.3-27.17,29.9c-.86,1.7-1.34,3.39-1.24,5.09-.86,1.95-1.97,2.79-3.14,3.3-1.9,1.18-.96,3.17-1.18,4.65-1.58,10.6,20.58,26.29,20.58,26.29,1.14,4.79,2.83,9.04,3.67,14.1.91,5.45-1.76,12.02-.99,16.75,1.11,6.85,8.72,7.54,7.68,18.01l-17.44-1.61c-5.06,10.11-1.52,16.69,10.91,19.64l8.21,24.52c13.19-3.01,22.48-1.41,39.72-9.2l15.68-1.55c2.89-4.93,9.01-7.56,6.91-16.05l21.7-2.37c1.7-1.58,2.51-4.04,5.27-4.56,4.25-.13,5.5-2.9,6.64-5.75,1.98-4.7,6.98-6.38,10.73-9.31.68-15.49,12.39-11.06,19.52-13.99l-.85-5.38c-4.08-4.45-7.61-9.51-8.88-23.68l-7.61,1.43-.17-6.89c2.33-2.5,4.01-8.43,3.41-12.65l3.54-1.66-.87-8.95,10.48-13.4-.33-6.56,18.06-.95-1.85-62.9h0Z" style=";cursor:pointer;fill:url(#grad_16);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Saara%20Ocidental" data-name="Saara Ocidental"><title>Saara Ocidental</title><path id="Westsahara" class="cls-47" d="M116.53,262.89c2.05-14.7-7.08-35.35,21.47-35.94l5.99-44.43,50.92,4.49,3.87-29.99-68.1-5.03c-6.32,9.7-9.99,17.91-19.53,21.7-9,3.57-12.53,14.68-15.07,24.31l-26.8,30.67c-.96,6.96-5.01,11.62-10.43,15.24-4.9,6.4-7.89,14.36-8.64,21.44l6.83-6.19s59.5,3.74,59.5,3.74Z" style=";cursor:pointer;fill:url(#grad_17);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Egito" data-name="Egito"><title>Egito</title><path id="Aegypten" class="cls-34" d="M726.49,264.61l131.97-3.94,4.25,4.2,8.71-1.1.9-7.35,9.66-2.67,2.05-9.05,4.24,1.4,5.34-5.57-2.89-14.26,4.62.16-11.23-10-30.81-50.89-.14-6.18c-7.29-4.78-12.69-10.83-15.94-18.3l-.29-4.74-4.65-3.38,1.21-7.53,13.81,18.46c1.24,1.42-.15,2.45.96,3.99,3.61,5,9.83,10.04,13.49,12.97,1.87-.63,4.07-.18,4.99-3.96l3.6-23.97-16.2-33c-10.94,7.65-21.87,10.71-32.81-.68l-13.37,1.02c-3.05,1.31-6.3,3.31-8.07.11l-21.57,12.6-35.71-7.96c-5.37-1.1-11.09-2.92-15.52-2.15-4.54,2.77-7.78.63-11.01-1.52-1.84,3.19-3.78,6.42-2.01,8.31l1.44,13c-3.16,5.1-6.08,10.32,3.91,22.32l7.03,119.65h0Z" style=";cursor:pointer;fill:url(#grad_18);stroke:#000;stroke-width:1px"/>
+  </a><g>
+    <a xlink:href="https://africaatual.com.br/?s=Etiópia" data-name="Etiópia"><title>Etiópia</title><path id="Aethopien" class="cls-36" d="M1120.01,494.09l-48.2,55.01-18.83-.34c-2.32.65-11.04,6.01-16.05,10.41-4.1,3.61-10.43,5.72-16.91,8.67-3.84.02-8.5,1.41-11.19-.48-6.3-6.11-13.52-3.12-20.65-.89-2.36,4.34-5.58,7.82-10.94,9.16l-25.76-4.01c-5.83-4.95-12.26-9.54-20.23-13.2l-14.32-.99v-11.64s-11.25-4.12-11.25-4.12l-8.14-18.59-11.68-9.34c2.18-3.49-3.54-6.37-6.45-9.46-3.95.89-7.91.08-11.86-2.04l3.48-4.18-.21-5.38,10.26.19c2.24-1.41,4.72-1.95,6.36-5.55l-.29-30.16,4.88-7.68,5.14.19,2.34-12.87c6.18-7.6,8.37-16.88,18.56-22.79l2.67-22.31,8.16-.23,1.13-2.66,3.96.07,3.4,5.64,4.89-12.97c3.23,2.08,7.45,2.16,9.34,6.73l8.24-1.61,1.39-2.64,1.48-.32,1.99,3.5c2.61-1.55,5.86-3.21,10.05-.5,1.21.52,2.63.79,5.75-1.03,3.3,1.78,5.3,5.42,9.98,5.24,10.55,9.21,20.78,18.8,29.83,29.72-.82.77-1.19,3.69-1.79,10.28l-3.91,7.01c-3.15,5.17.66,9.73,6.66,7.58l5.26-2.02,5.28,2.16c-6.38,7.35,8.81,20.16,22.49,32.95l49.41,15.79,16.27-.28h0Z" style=";cursor:pointer;fill:url(#grad_19);stroke:#000;stroke-width:1px"/>
+    </a><text class="cls-56" transform="translate(941.19 500.17)"><tspan class="cls-54" x="0" y="0">E</tspan><tspan class="cls-51" x="11.74" y="0">tiópia</tspan></text>
+  </g>
+  <a xlink:href="https://africaatual.com.br/?s=Argélia" data-name="Argélia"><title>Argélia</title><path id="Algerien" class="cls-23" d="M200.98,137.56l16.03-7.99,3.31,1.18,5.49-4.77,9.22.85.5-4.26c19.08.93,23.04-4.17,26.41-9.28l15.97-6.58,5.9.18-3.09-4.09.81-3.23-.13-5.35c6.25-.82,13.95.18,14-6.35l25.84.36,3.59-7.43c-4.95-1.82-5.84-8.98-5.18-16.59.49-5.65.05-18.51.05-18.51-1.71-2.06-3.84-4.01-4.33-6.97,1.38-.61,7.87.45,11.81-4.83,2.03-2.72,4.62-8.2,8.01-7.13,3.95,1.25,11.52,2.04,11.98-.47.49-2.68,7.83-8.59,18.42-8.55,19.4.06,44.47-7.32,52.66-4.92,8.19,2.4,18.86-3.19,23.59-2.88,4.77.31,6.21,5.51,12.71,1.08,2.43-1.65,11.21,5.23,19.58,2.79,0,0-5,2.22-5.28,7.35-.43,7.9-1.17,32.49-1.17,32.49-.83-1.33-6.78-.33-7.71,3.68-1.27,5.45-7.41,4.04-7.9,6.8-.98,5.55,3.86,10.64,9.56,15.61,1.46,1.28-.54,8.34.91,9.63,4.42,3.94,12.24,6.62,12.24,6.62,1.82,18.07,5.04,30.55,5.04,30.55-8.28.55-3.86,8.24,1.72,16.45l.35,47.01s-7.48,1.52-6.96,3.45c1.16,4.33,1.43,7.53,6.9,12.4,3.51,3.12,3.58,8.39,3.27,11.85-.35,3.99,3.68,5.8,4.73,5.78,8.21-.2,15.15-4.19,22.92,17.24l-98.33,64.62c-14.59,6.29-38.63,10.05-39.46,9.68-5.48-2.41.87-8.45-.97-12.48-1.84-4.04-4.06-7.08-10.31-6.41-3.32.36-5.07-3.92-6.38-3.7-5.32.88-6.67-5.16-7.85-6.24-4.67-4.27-9.3-5.51-8.24-9.39l-143.69-109.54,3.45-29.73h0Z" style=";cursor:pointer;fill:url(#grad_20);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Botsuana" data-name="Botsuana"><title>Botsuana</title><path id="Botsuana" class="cls-28" d="M729.98,935.02l-10.63,5.97c-10.49.06-11.14,6.23-15.07,9.55l-2.96-8.31-39.73,3.48-2.27,61.54-16.27-.38-1.1,44.42c4.44,5.45,10.45,11.4,13.46,15.37,2.93,3.87,1.06,11.43-1.79,18.49,7.87,3.33,15.51,3.49,23.09,1.52,1.13-2.99,2.67-5.15,4.72-6.31,3.28-1.89,5.99-4.29,7-8.23l9.9-8.26c6.1.53,10.79,2.95,15.56,6.44,10.09.14,16.09-1.7,20.28-3.83l1.96-9.3,58.09-46.42c-7.31-5.32-10.96-4.1-15.14-5.08-4.21-.98-9.4-8.46-8-21.31-4.03-.79-6.61-3.04-8.82-5.65-2.53-4.24-5.83-3.83-8.77-5.61-4.55-6.33-12.93-14.46-13.57-19.35-.31-2.37-1.56-2.24-3.34-4.89-2.05-3.04-4.75-10.13-6.61-13.87h0Z" style=";cursor:pointer;fill:url(#grad_21);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Burúndi" data-name="Burúndi"><title>Burúndi</title><path id="Burundi" class="cls-7" d="M803.65,681.4l2.43-2.28,2.95.15,1.47,4.12,8.25-1.62.44-5.16,10.31-.59c-3.41,5.92,1.67,9.16,3.83,12.15-6.91,16.14-12.79,21.81-18.13,22.07-7.08.03-6.15,2.62-6.91,4.89-.51-7.17-.14-13.87.31-19.74.55-7.18-1.84-12.47-4.95-13.99h0Z" style=";cursor:pointer;fill:url(#grad_22);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=República%20Democrática%20do%20Congo" data-name="República Democrática do Congo"><title>República Democrática do Congo</title><path id="Demokratische_Republik_Kongo" data-name="Demokratische Republik Kongo" class="cls-19" d="M628.01,575.85c-2.92,8.72-6.41,14.91-10.05,24.39-4.78,12.44-3.72,31.62-6.15,48.58-12.64,5.73-16.64,14.91-23.1,23.11l-5.04,24.13c-9.12,8.93-17.61,20.39-28.6,21.85-.67-13.46-12.33-6.99-13.61-1.69-5.55,3.67-7.36-.14-10.5-1.31-4.01,2.89-6.92,6.33-6.96,11.2.57,7.78-2.97,7.36-5.53,8.9l1.5,5.93,20.84-7.13,45.58.82,4.23,2.47c10.36,38.42,18.77,34.63,26.2,36.5,11.58-4.85,14.68-2.15,20.83-2.18l4.48-17.47,12.17.69,1.56-3.19,6.76,1.05.1,7.06,14.67-1.07,1.53,38.68,8.36,17.41-6.38,8.65,5.82,4.92,3.11-6.22,19.24-.34,6.98-2.34,6.03-.11,2.19,8.6,11.22-3.71c.6,2.58,1.71,4.47,3.19,5.86,3.64,3.4,10.45,8.09,16.51,8.18,4.28.07,7.72-4.33,11.46-3.54,5.11,7.08,11.16,9.14,17.5,9.66,4.71,7.31,7.88,16.16,21.27,14.78l5.25,3.65-.37-18.7c-9.3,2.99-14.95-1.34-19.75-7.34.95-7.38,3.93-14.08,7.33-20.65.3-7.59-.73-14.58-2.59-22.18-.41-1.66,1.76-7.86,4.53-11.5l30.17-7.39c-3.12-16.91-14.11-20.34-17.26-32.31-3.86-14.65-5.74-32.21-3.69-49.35-.57-8.02-4.24-12.27-9.55-14.53l9-12.9,7.29-8,1.13-28.03,10.23-15.53,16.45-14.81-9.92-6.45.05-17.68-20.55-17.43c-1.84.17-2.68,1.99-3.97,3.07-4.14,1.29-7.95-.7-11.91-1.24-2.13,4.77-10.91,2.27-11.95-.46-.3-.79.39-2.39-.81-2.84-2.59-3.5-5.26-5.86-7.85-8.06l-8.56.41-2.79,3.21-3.15-2.61-1.96,3.06-4.09-5.35-18.48,1.6v2.98s-8.22,1.51-8.22,1.51l-1.3-3.16-20.96,7.43c-5.87-4.26-8.03-1.95-11.46-2.09l-3.69,8.03c-17.41-.66-24.68-.66-27.55-4.54-5.51,6.07-6.85-1.41-10.23-2.28-1.91-8.88-6.95-6.24-10.47-9.24-6.5,4.36-10.05,8.72-13.09,13.09.04,6.07-.93,11.14-2.64,15.46h0Z" style=";cursor:pointer;fill:url(#grad_23);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Djibuti" data-name="Djibuti"><title>Djibuti</title><path id="Dschibuti" class="cls-25" d="M1029.86,413.43l-9.84,7.35c-1.71,4.96-.77,8.95-2.16,11.3-5.65,9.55-4.93,10.29-3.18,12.41,2.36,2.85,8.58.82,11.81-1.09l5.14,2.2,5.73-8.67c-3.53-2.99-7.05-1.45-10.58-1.62.96-4.32,5.81-5.3,9.26-7.49,2.54-7.87-2.86-12.88-6.17-14.4h0Z" style=";cursor:pointer;fill:url(#grad_24);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Eritreia" data-name="Eritreia"><title>Eritreia</title><path id="Eritrea" class="cls-20" d="M942.45,381.55c3.07,2.1,6.14,1.84,9.22,6.65l8.16-1.63,1.59-2.56,1.35-.36,1.81,3.37c4.12-2.18,7.84-2.27,10.45-.21,1.59,1.26,3.94-.49,5.65-1.13,3.18,2.58,6.34,5.4,9.79,5.3,11.2,9.26,20.86,19.29,29.85,29.65l9.7-6.76c-1.4-3.7-3.25-7.09-9.82-7.25-.33-2.98-1.59-5.62-5.77-7.23-.89-3.58-3.97-3.51-6.39-4.53-2.04-5.69-7.03-8.8-11.11-12.7-4.61,1.08-6.74-1.97-8.92-4.93l-3.5-.68-2.51,1.54c-2.62-2.16-3.34-5.13-4.07-8.1l-3.76-1,.95,5.21c-2.27,1.39-3.52-2.36-4.7-6.41l-7.65-11.11c-4.99-23.25-9.34-26.1-13.8-32.44-1.23,2.89-1.44,6.41-3.46,7.98l-11.26,5.86c-1.82,3.16-4.63,4.09-7.62,4.06-4.22,20.12-6.44,33.1-6.24,49.44h8.68s.84-2.82.84-2.82l4.01.23,3.3,5.23,5.25-12.66h0Z" style=";cursor:pointer;fill:url(#grad_25);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Gabão" data-name="Gabão"><title>Gabão</title><path id="Gabun" class="cls-39" d="M497.68,699.93l-30.11-31.15-7.18-18.34,6.62-6.35,1.85-10.32,8.47,1.85c.49-.51,1.25-.88.79-1.85l-7.35-3.77,2.32-10.53,28.19-1.45.13-18.14h34.94l-2.71,3.81-.31,11.83c3.15,1.2,5.26-1.4,7.3-5.14,5.37-.84,15.23,4.02,12.55,13.28-4.47,5.03-6.51,9.72-4.91,14,1.18,3.15,2.59,6.21,3.5,10.88l-2.71,24.65-5.62,4.06c-2.53-4.17-7.18-5.68-13.7-4.86-2-2.51-3.97-5.72-7.77-.65l-14.57,8.97,1.26,12.05-10.98,7.16h0Z" style=";cursor:pointer;fill:url(#grad_26);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Quênia" data-name="Quênia"><title>Quênia</title><path id="Kenia" class="cls-9" d="M1015.58,664.11c-2.2,3.43-4.6,6.6-9.43,6.74-1.8,4.77-4.12,9.11-10.1,10.58-6.59,11.9-11.6,25.57-19.82,35.62l-23.01-15.42-3.61-13.41-70.11-44.02,23.07-35.28.49-19.77-7.93-6.53c-.98-7.63-2.77-14.52-9.04-17.3l8.16-7.13,22.81-1.03,14.19,1.22c4.86,2.51,7.45,2.6,20.32,13.33l25.84,3.88c4.12-1.42,7.96-3.53,10.83-9.27,6.24-.9,12.86-6.3,20.96,1.4,2.65.94,6.9.54,11.1-.07-4.82,7.7-9.89,13.92-14.92,20.34l.43,64.11,9.79,12.01h0Z" style=";cursor:pointer;fill:url(#grad_27);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Líbia" data-name="Líbia"><title>Líbia</title><path id="Libyen" class="cls-37" d="M510.43,78.57s2.5,9.67-4.97,14.98c-3.76,2.67-16.04,11.68-16.04,11.68,1.04,5.5,2.33,19.25-9.6,21.13-8.2,1.29-3.9,7.92,1.58,16.91l.35,46.82s-7.3,1.43-6.78,3.35c1.16,4.33,1.25,7.44,6.71,12.3,3.51,3.12,3.58,8.76,3.27,12.22-.35,3.99,4.14,5.71,5.2,5.69,8.21-.2,14.68-4.1,22.46,17.34l38.57,1.19c4.49.95,9.25,7.84,9.25,7.84l22.09-6.27,130.04,64.3-.23-10.44c14.38,1.17,16.03-.48,16.03-.48l-8.89-151.93c-5.22-7.17-10.37-14.19-4.09-22.14,0,0,.04-8.43-1.53-13.21-1.64-4.98,2.85-8.36,2.85-8.36-.07-6.44-12.43-5.95-18.94-6.29-8.54-.44-14.27-1.61-12.79-8,0,0-22.32-8.01-30.95-2.73-4.59,2.81-14.27,7.29-16.03,13.04-1.18,3.86-.12,6.49,2.18,10.41,4.03,6.87-9.59,30.47-25.16,11.59,0,0-20.45-5.63-32-8.15-11.31-2.47-19.11-12.39-14.41-18.39.46-.59-30.68-9.6-30.68-9.6-14.38,2.22-24.91-1.98-27.47-4.78h0Z" style=";cursor:pointer;fill:url(#grad_28);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Madagascar" data-name="Madagascar"><title>Madagascar</title><path id="Madagaskar" class="cls-40" d="M1069.99,1078.48l47.99-102.14c3.67-11.53,5.85-23.05,11.26-34.58,3.67-4.86,8.33-9.36,5.4-16.58l1.04-9.91c.54-2.99,2.19-2.93,4.69-.52l1.47,5.98c1.78-.57,3.53-1.17,3.4-4.14l-4.86-52.94-9.18-9.94-5.3,4.39-1.38,13.59-3.06,2.7c-1.61-.49-3.97-2.92-3.27,2.59l-4.55,4.99c-5.18-9.6-5.94-1.08-4.54,3.07-.14,1.81.37,4.91-2.08,2.09l-3.71,5.98,5.27,3.92h-3.13l-6.78,4.91,1.04-5.95-6.78,6.78,1.56,8.34-4.57.18.9-3.74c-4.22-2.78-7.66,3.1-11.44,5.12l4.17,6.78-5.21.52-2.09-6.26-8.41,1.38c.26,2.96-3.14,3.82-6.19,4.88l-.52-4.17-4.69,4.69-8.19.4-1.6,7.05-11.07,16.01c8.46,7.43,5.03,24.2,7.3,36.5-3.11,9.92-9.16,17.49-14.6,25.55-6.33,4.18-9.18,8.35-10.14,12.53-.92,4.01-2.87,11.89-1.69,15.9,1.37,4.68,3.96,3.09,4.07,7.76l1.54,7.67c-7.74,29.79,11.52,29.35,15.67,36.62,1.89-.86,4.29.6,6.13-.39,4.09-2.21,9.33-7.66,14.8-5.85,4.57,1.52,8.01-.22,11.34-1.76h0Z" style=";cursor:pointer;fill:url(#grad_29);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Maláui" data-name="Maláui"><title>Maláui</title><path id="Malawi" class="cls-12" d="M882.77,801.72l9.96,32.83-2.94,29.15c5.91,5.32,11.79,9.65,20.08,23.48,1.04,1.74,2.13,6.08,1.76,9.56l-3.61,15.41-9.02,3.93.7,13.48-4.79.07c2.47-6.33.1-5.15-.96-5.53-6.54-4.13-8.98-10.2-10.19-15.65,5.35-8.23,5.03-14.84,4.42-21.21l-8.85-1.64c-6.83,1.67-8.16-.84-8.82-3.11-3.71-8.68-5.41-5.34-6.77-5.92l-5.28-7.26,9.25-17.16,7.22-.81-4.91-6.4,4.3-22.31,4.1-3.02-11.83-23.38c3.44,3.02,7.24,4.04,16.15,5.5h0Z" style=";cursor:pointer;fill:url(#grad_30);stroke:#000;stroke-width:1px"/>
+  </a><g>
+    <a xlink:href="https://africaatual.com.br/?s=Marrocos" data-name="Marrocos"><title>Marrocos</title><path id="Marrocos" class="cls-14" d="M198.93,157.45l2.58-19.74,15.48-7.99,3.49,1,5.49-4.49,9.12.66.5-4.35c19.08.93,22.95-4.17,26.32-9.29l15.97-6.49h5.99l-2.99-3.99,1-3.69-.5-4.79c6.25-.82,13.95.18,14-6.35l25.94.36,3.49-7.99c-4.95-1.82-5.84-8.98-5.18-16.59.49-5.65.05-18.51.05-18.51-1.71-2.06-3.84-4.01-4.33-6.97-4.16-.77-9.27-.86-11-3.35-6.04-1.04-12.02-1.59-17.42-1.04-9.89.99-13.95-2.57-18.02-11.93-9.52-.62-19.61,19.84-26.96,29.95-17.76,4.94-30.61,12.94-39.44,23.46,1.18,4.28-.89,5.92-5.2,8.75-2.79,1.82-12.58,17.47-9.27,26.2.04,6.82-5.28,18.19-20.56,25.76,0,0-7.12,6.66-18.39,10.34-4.75,1.55-15.78,2.79-19.11,5.86l68.96,5.24h0Z" style=";cursor:pointer;fill:url(#grad_31);stroke:#000;stroke-width:1px"/>
+    </a></g>
+  <a xlink:href="https://africaatual.com.br/?s=Moçambique" data-name="Moçambique"><title>Moçambique</title><path id="Mosambik" class="cls-49" d="M813.27,893l3.53,9.24-.27,4.62,12.23.92,28.65,11.15c2.93,16.01,1.05,29.4-3.6,41.28-.13,2.33-.9,4.55-.62,6.68.53,3.99,2.5,9.5.26,14.08-5.76,11.8-11.13,23.61-12.52,24.38-4.75,2.63-10.66,10.32-10.82,16.48l2.86,70.74,10.83.7,2.89-10.02-4.35,1.63c.66-3.96-.25-7.93,3.91-11.89l34.76-13.74c4.3-3.16,6.98-7.95,9.97-12.42l-4.06-1.4,7.2-27.17-3.7-1.26-2.99-22.87c-9.85-6.04-4.15-15.43-.18-17.62l21.01-17.86,1.73,3.56,7.79-8.61-1.72-2.65,5.07-.93,1.51-4.36,25.75-12.67,6.43.07c4.88-3.69,8.79-7.66,15.9-10.72l-.46-3.82,8.58-6.64c2.06-2.11,3.83-5.24,6.52-5.13l.38-4.25-1.63-1.81,4.69-7.04,1.19-4.7-.75-3.07-2.88-4.37.99-17.21c-2.19-2.13-.98-3.58.19-5.04l-.57-19,6.9-11.63c.18-3.19.44-6.37-.73-9.56-10.59,6.3-28.31,17.28-37.27,11.65-3.92.48-8.33.47-12.12,5.41-3.22-.3-6.14-.91-9.99-.58l-12.68,2.3c-2.3-2.75-4.61-5.48-9.95-2.5l-18.49-.6-2.89,28.91c9.12,7.34,17.15,16.78,21.16,26.46,2.44,5.89-1.98,14.39-2.83,21.91l-9.18,3.97.48,12.88-4.52.68c1.1-2.69,2.32-5.44-1.63-5.77-4.99-4.23-8.82-9-9.34-15.3,3.82-6.22,5.36-13.25,4.35-21.2l-8.9-1.63c-3.46.84-7.48.77-8.39-1.99-2.4-7.33-4.73-7.72-7.45-6.98l-50.28,16.31h0Z" style=";cursor:pointer;fill:url(#grad_32);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Namíbia" data-name="Namíbia"><title>Namíbia</title><path id="Namibia" class="cls-24" d="M509.19,927.45c.71,9.32,1.58,18.58,10.13,25.16l35.3,62.86.9,28.85,6.3,13.35c.35,5.2-1.56,10.4,1.63,15.59l4.39,24.55,19.17,21.34c11.91-12.79,16.24-2.46,19.22,5.73,7.29-.69,14.58-1.36,21.86-.1,3.41-3.08,6.9-6.14,12.28-8.44l2.8-109.56,16.21.53,2.33-61.69,39.58-3.49,3.04,8.27c2.85-3.13,6.75-8.89,12.57-9.15,5.26-.24,7.83-3.65,13.01-6.41l-3.79-5.52-25.48,4.24-28.45,6.62-46.05-6.15-7.71-6.48-72.52.84c-3.46-4.59-16.58-15.03-26.07-2.72-3.21-3.83-7.08.97-10.64,1.76h0Z" style=";cursor:pointer;fill:url(#grad_33);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=República%20do%20Congo" data-name="República do Congo"><title>República do Congo</title><path id="Republik_Kongo" data-name="Republik Kongo" class="cls-16" d="M514.38,721.62l-16.81-21.7,11.25-7.15-1.32-12.17,13.76-8.34c2.35-1.85,4.11-6.33,8.34.27,7.31-.87,11.57,1.01,13.9,4.63l5.82-3.97,2.38-24.22c-.11-8.34-9.45-13.79,1.72-25.67,1.88-7.81-5.11-13.16-12.84-12.84-1.89,2.42-2.6,6.31-7.26,5.27l.24-11.62,2.78-4.23,22.5.27,10.87,3.86c4.05-2.07,9.48,4.08,13.26,4.72l-.57-18.64c8.53-10.86,14.81-14.1,21.84-15.75l10.72,4.9,13.23-3.71c-3.25,8.69-6.79,15.83-10.08,24.36-5.64,14.62-3.76,32.44-6.33,48.82-12.22,5.36-16.65,14.76-23.03,23.16l-5.27,24.26c-11.5,12.32-21.65,22.2-28.21,21.66-.04-6.93-7.56-13.07-13.7-1.68-4.28,2.83-7.36,1.36-10.65-1.76-4.76-6.28-6.32-.96-8.47,2.25l-8.07,5.02h0Z" style=";cursor:pointer;fill:url(#grad_34);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Ruanda" data-name="Ruanda"><title>Ruanda</title><path id="Ruanda" class="cls-48" d="M827.22,653.85l-7.36,5.89h-2.5l-1.47-2.06c-6.53,6.52-11.41,13.86-16.42,21.14,1.81.43,3.25,1.31,4.27,2.72l2.43-2.28,2.8.22,1.4,3.76,8.47-1.69.37-5.08,10.53-.59c1.54-2.11,2.92-4.22,5.23-6.33l-7.73-15.69Z" style=";cursor:pointer;fill:url(#grad_35);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Zâmbia" data-name="Zâmbia"><title>Zâmbia</title><path id="Sambia" class="cls-6" d="M830.04,774.9l-30.44,7.51c-1.98,3.62-3.38,5.71-4.15,9.81-.2,1.06.72,3.25,1.04,6.24.64,5.92,2.64,16.29.83,19.09-4.25,6.56-7.12,18.68-6.88,19.03,2.43,3.48,7.35,7.03,10.26,7.79,4,1.06,8.5.56,9.47-.95l.48,19.22c-1.56-1.29-3.8-2.19-4.91-3.59-6.39-.54-12.15,2.88-21.55-14.9-6.17-.53-12.28-2.33-17.55-9.67-2.56-.67-6.83,2.83-10.67,3.69-11.01-1.05-14.17-6.27-16.98-7.88-1.91-1.77-3.12-3.83-3.49-6.23l-11.33,3.76-2.03-8.76-4.69.15-4.03,32.82,3.71,3.74-34.56-.89-1.66,61.51,19.25,17.01,26.09-4.09,3.82,5.73,1.65,3.86,20.41.22,2.79,2.45,3.81-1c11.01-14.39,21.04-18.07,31.17-22.86l.42-9.56c7.99-4.95,16.62-7.73,26.6-5.82l-3.74-9.47,50.71-15.89-5.4-7.9,9.14-17.04,7.07-.83-4.57-6.23,4.16-22.44,4.16-2.91-8.31-16.21-3.79-7.51-19.44-6.52c-6.61-9.4-8.16-7.63-10.22-7.08l-6.63-7.38h0Z" style=";cursor:pointer;fill:url(#grad_36);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Zimbábue" data-name="Zimbábue"><title>Zimbábue</title><path id="Simbabwe" class="cls-3" d="M731.63,938.94l5.06,10.25c1.66,1.93,3.83,3.73,3.68,6.87,3.95,6.75,8.88,11.55,13.38,17.2,3.46,1.08,6.51,2.65,8.61,5.42,2.12,2.56,4.53,5.14,8.79,5.8-1.8,10.42,2.88,19.4,7.78,21.27,5.8.26,11.29,1.34,15.44,5.31,11.8,1.41,13.18,3.05,15.97,4.65,9.66-3.23,14.17,2.16,19.66,5.88,1.32-7.88,5.96-12.29,11.21-16.44,4.15-6.04,7.95-15.5,11.92-23.4,2.94-4.89.57-10.07-.14-15.15l.78-6.49c7.14-17.9,4.95-28.59,3.79-41.19l-28.99-11.19-12.18-.87.4-4.13c-10.33-3.35-18.73,1.16-26.43,5.41l-.35,9.51c-23.71,10.58-24.97,16.33-31.5,22.98l-3.54,1.1-2.88-2.55-20.47-.25h0Z" style=";cursor:pointer;fill:url(#grad_37);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Somália" data-name="Somália"><title>Somália</title><path id="Somalia" class="cls-10" d="M1037.44,436.59l-5.87,9.16c-5.71,8.23,9.95,20.81,22.82,32.83l49.76,15.96,16.04-.67-48.32,55.29-19.53-.39c-6.21,3.49-12.28,7.06-16.73,11.6-5.08,3.16-10.76,5.12-16.16,7.65-3.35,7.31-8.93,13.29-13.96,19.6l.16,64.16,9.79,12.31,22.51-25.21,37.73-35.61,4.34-.52,15.81-14.96.65-2.99c8.68-6.59,19.48-17.65,22.18-23.12,4.77-9.66,10.92-17.85,17.77-25.69l14.86-42.91c2.89-2.79,5.06-6.54,6.87-10.75.75-4.5,3.44-6.09,5.51-8.62l1.69-21.49c4.81.68,2.49-8.84,2.76-14.66-1.86-1.66-3.93-4.39-.04-6.59l-.04-5.36c-3.49.29-7.01-3.7-10.45-1.01-4.3,4.05-10.04,6.94-16.58,7.48-7.28.6-13.2,4.81-16.25,3.78-4.93,4.09-11.21,5.48-19.36,3.12-5.44,4.84-9.01,11.13-26.49,6.69l-11.14,7.96c-17.19,4.66-21.67-9.25-30.32-17.07Z" style=";cursor:pointer;fill:url(#grad_38);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Sudão" data-name="Sudão"><title>Sudão</title><path id="Sudão" class="cls-2" d="M893.91,240.44l-5.44,5.53-4.47-1-2.09,9.03-9.66,2.53-.88,7.34-8.53.97-4.06-4.25-132.09,4,1.59,33.09c-5.62.43-11.41.44-15.97-.19l.25,10.53,1.53,62.59-17.91.97.22,6.69-10.25,12.97.66,9.22-3.44,1.56c-.33,5.76-.99,10.8-3.41,12.38l.12,7.47,7.47-1.56c1.5,8.38,1.87,17.19,8.91,23.56l.91,5.59-3.34.47c5.64,7.02,12.15,13.6,15.84,21.59-6.27,19.42,2.64,16.69,8.06,19.06l.03-.28,14.53-28.44h13.5l4.5,8.62,6.5-.62h19.56v-7.38l20.44.66.16,5.84,9.34-3v-5.69l10.69-3.94,16.16,10.62,17.16-22-1-13.88-5.94-4.44h11.44v-5.69l6.5,2.62,6.03,33.53,7.47,2.84,4.47,8.5v11.78l7.72-2.84h.03l-.25-20.41,5.03-7.47,5.09.06,2.5-12.91c6.03-7.42,8.4-16.95,18.09-22.28l3.06-24.41c-1.76-17.23,3.47-32.1,5.97-47.91,2.49-1.03,5.35.87,7.38-3.91l11.16-5.66c2.2-1.47,2.95-4.9,3.59-8.44-1.51-3.38-3.68-2.77-5.69-3.19-3.29-6.33-8.76-6.88-13.5-9.34l-6.62-40.09-5.25-5.56c1.34-14.37-15.58-16.92-23.88-25.5Z" style=";cursor:pointer;fill:url(#grad_39);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=África%20do%20Sul" data-name="África do Sul"><title>África do Sul</title><path id="Suedafrika" class="cls-45" d="M586.99,1119.16l26.84,54.02.35,12.35c-1.36,2.97-3.58,3.06-6.07,2.58-1.01,1.42-1.95,3.25.26,4.63,3.33,5.91,5.73,13.09,9.97,18.15,3.48,4.16,8.65,6.33,12.74,9.92l10.66.85c2.19-1.54.2-3.64,8.15-4.42l15.61-.1c4.93-1.94-.62-6.81,15.46-5.62,2.64.33,3.78,3.23,7.93.99,7.46-1.2,14.59,1.64,21.86,2.74,2.16-1.72,1.35-4.65,13.46-2.31l1.24-4.71,14.19.22,84.11-78.17c13.34-5.54,16.29-21.69,20.03-37.04l-10.56-.71c-.11-1.28-10.14,5.9-11.41,6.04-5.42.6-8.55-1.15-7.77-10.65.58-7.08,8.17-12.72,10.17-14.03,2.67-1.75,5.34,4.84,8.01,3.1,0,0-.94-30.12-2.07-55.32-5.66-3.45-9.73-9.37-19.82-5.97-5.3-3.96-10.59-3.55-15.89-4.79l-58.19,46.15-2.14,9.64c-6.61,3.49-13.22,3.02-19.83,3.72-5.01-3.81-10.4-6.06-16.27-6.41l-9.71,8.5c-.91,4.68-3.63,5.13-5.71,7.06-3.3,1.92-5.03,4.35-5.75,7.13-9.78,2.42-16.64.82-23.02-1.45,1.23-5.72,4.91-9.44,1.84-18.67l-13.53-15.14-1.76,65c-4.09,1.77-8.19,4.46-12.28,8.39-6.82-.58-12.49-1.53-21.95.18-1.53-7.18-8.09-19.04-19.15-5.86Z" style=";cursor:pointer;fill:url(#grad_40);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Essuatíni" data-name="Essuatíni"><title>Essuatíni</title><path id="Swasiland" class="cls-42" d="M832.31,1077.54l.76,14.71c-4.4,2.2-7.67,4.4-11.41,6.6-4.11-.1-6.74-1.18-7.39-4.47-1.04-5.24-.45-8.81,2.46-13.22,2.11-3.2,5.94-7.24,8.5-7.67,1.32-.22,3.27,1.76,4.4,3.43l2.68.62h0Z" style=";cursor:pointer;fill:url(#grad_41);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Tanzânia" data-name="Tanzânia"><title>Tanzânia</title><path id="Tasania" class="cls-30" d="M879.48,644.11l-6.07,9.04-46.02.78,7.54,15.5c-11.88,11.99-4.33,14.26-1.5,18.89-5.21,9.7-9.22,21.56-19.64,21.95-2.62.66-4.54,0-5.03,3.22-1.15,7.54,2.16,23.15,5.19,32.17,3.11,6.96,8.6,11.67,11.58,17.5,2.74,4.04,3.42,8.09,4.72,12.14l6.38,7.2c2.69-.8,5.69-.08,9.94,6.89l19.15,6.32c4.13,3.83,10.66,4.86,17.07,6.02l10.04,33.13,18.77.48c3.24-2.04,6.49-1.87,9.73,2.35,6.98-1.1,13.23-2.95,22.41-1.84,2.91-3.12,6.52-5.44,12.54-5.06,7.21,5.75,27.77-5.94,36.63-11.66-2.16-3.9-6.1-6.02-9.75-8.41.29-4.43-1.49-9.28-3.09-14.09-1.86-2.94-3.3-5.77-2.07-7.93l-4.35-9.51,2.73-.89c-.71-7.25-.66-14.1,3.66-18.64-2.97-6.14-13.08-11.01-12.49-18.3l8.63-24.3-22.91-15.17-3.79-13.52-69.98-44.27h0Z" style=";cursor:pointer;fill:url(#grad_42);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Tunísia" data-name="Tunísia"><title>Tunísia</title><path id="Tunesien" class="cls-17" d="M495.52,10.19c-3.02.1-14.84-6.06-21.48,3.6,0,0-5,2.22-5.28,7.34-.43,7.9-1.19,32.5-1.19,32.5-.83-1.33-6.75-.33-7.69,3.69-1.27,5.45-7.42,4.03-7.91,6.78-.98,5.55,3.86,10.65,9.56,15.62,1.46,1.28-.54,8.33.91,9.62,4.42,3.94,12.25,6.62,12.25,6.62,1.82,18.07,5.03,30.56,5.03,30.56,1.19.75,13.82-3.59,9.46-21.35-.5-2.06,25.88-10.6,21.15-27.12-.49-1.72-4.79.32-5.48-2.8-1.57-6.99-1.36-8.71-4.02-9.76-1.33-.53-6.86,4.78-7.98,4.1-2.5-1.51-5.63-5.03-4.28-6.78,2.33-3.01,19.16-13.44,19.33-19.19.25-8.56-2.91-9.38-7.11-11.66-2.38-1.29-1.53-5.35-.76-7.66.47-1.42,9.56-4.51,8.51-7.8-.71-2.23-2.03-2.57-2.51-4.31-.36-1.29-7.22,5.89-7.65,4.78-1.14-2.92-1.49-4.71-2.87-6.8h0Z" style=";cursor:pointer;fill:url(#grad_43);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Uganda" data-name="Uganda"><title>Uganda</title><path id="Uganda" class="cls-15" d="M833.67,575.05l3.3-2.5c13.28,3.39,27.12,1.45,40.97-.48l8.29-6.86c4.71,2.77,8.23,7.53,8.93,17.45l7.98,6.38v19.37l-29.68,44.68-46.28.85-7.08,5.74-2.76.05-1.59-2.13,1.06-27.61,10.37-15.74,16.54-14.84-10-6.32-.06-18.04h0Z" style=";cursor:pointer;fill:url(#grad_44);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=República%20Centro-Africana" data-name="República Centro-Africana"><title>República Centro-Africana</title><path id="Zentralafrikanische_Republik" data-name="Zentralafrikanische Republik" class="cls-46" d="M571.36,511.99l-15.38,25.23,2.06,18.34c6.57,12.91,14.23,24.84,24.45,34.47,6.34-7.06,9.13-12.5,21.69-15.75l10.93,4.75,12.25-3.45c3.04-3.53,2.79-9.11,3.03-14.39,4.21-6.87,8.75-10.48,13.32-13.75,3.39,2.62,9.39.6,9.84,8.44,4.01,4.52,7.8,7.21,10.72,3.02,3.39,5.02,17.81,3.41,27.72,4.51.57-1.86,1.62-4.32,3.65-8,3.32-.5,6.31-1.81,11.37,1.88l20.95-7.33,1.36,3.09,8.38-1.35-.15-3.12,18.51-1.54,4.12,5.29,1.91-2.86,3.16,2.31,2.66-3.06,8.62-.34c-1.76-4.89-1.01-10.68-14.08-13.77l-6.72-13.73c-6.74-6.45-18.68-9.43-19.55-19.79l-5.16-4.99c-4.38.2-8.19,2.1-13.07-5.81-7.88-1.2-13.23-2.43-8.05-18.4-4.05-9.77-10.23-14.4-15.6-21.87-11.3,2.16-15.84,1.58-16.23,13.27-3.59,2.86-8.86,4.32-10.5,8.8-1.42,3.31-2.6,5.86-7.62,6.29-1.43.89-3.17,2.69-4.97,4.65l-21.41,2.23c1.12,4.03.69,7.66-3.92,12.15-1.23,1.2-2.11,2.67-3.26,3.96l-15.42,1.43c-17.83,7.86-26.77,6.2-39.61,9.14h0Z" style=";cursor:pointer;fill:url(#grad_45);stroke:#000;stroke-width:1px"/>
+  </a><a xlink:href="https://africaatual.com.br/?s=Lesoto" data-name="Lesoto"><title>Lesoto</title><path id="Lesotho" class="cls-26" d="M778.1,1147.4c-1.21.11-3.31.47-4.83,1.07-1.11.44-2.12.91-2.95,1.74-.67.67-.85,1.67-1.07,2.55-.23.91-2.08,2.1-2.82,2.28-1.03.26-2.41,0-3.48,0-2.15,0-3.17-.47-4.42-2.15-1.53-2.05-3.46-3.62-4.83-5.9-.97-1.61-1.85-2.59-2.41-4.29-.42-1.27-.27-2.69-.27-4.02,0-1.71.79-3.28,2.28-4.02.18-.09.36-.18.54-.27,1.75-.88,2.19-2.86,3.48-4.16,1.43-1.43,3.28-2.7,4.83-4.02.98-.84,2.38-1.59,3.48-2.15,1.69-.85,3.31-1.3,5.09-1.74,1.34-.33,2.9-.79,4.02-1.07.22-.06.45-.09.67-.13s.45-.09.67-.13c1.58-.32,3.57.47,4.42,1.61,1.17,1.56,2.63,3.06,3.75,4.56.59.79.55,2.71,1.07,3.75.74,1.48,1.62,2.59,2.15,4.16.53,1.6-.23,3.29-.94,4.69-.84,1.67-1.97,2.64-3.22,3.89-1.02,1.02-2.12,1.85-3.22,2.68-.58.44-1.36.69-2.01,1.07Z" style=";cursor:pointer;fill:url(#grad_46);stroke:#000;stroke-width:1px"/>
+  </a><g>
+    <a xlink:href="https://africaatual.com.br/?s=Angola" data-name="Angola"><title>Angola</title><polygon id="_angola_" data-name="&amp;lt;angola&amp;gt;" class="cls-29" points="519.96 740.94 529.44 752.32 532.6 762.87 538.93 773.42 539.46 780.8 536.3 785.02 532.08 787.13 534.19 794.52 538.41 802.43 542.63 811.4 545.26 819.31 545.26 833.55 542.1 840.93 539.46 843.57 538.93 845.68 533.66 846.21 532.08 849.37 531.02 852.54 527.33 856.76 524.69 860.98 523.11 868.36 520.47 875.75 520.47 883.66 517.31 889.99 516.25 895.26 514.67 898.43 510.98 903.18 510.98 917.42 509.19 927.45 519.83 925.69 529.97 920.05 535.24 921.64 545.9 928.4 618.42 927.56 626.13 934.05 672.18 940.19 700.63 933.57 680.82 914.78 682.57 854.87 717.13 855.76 713.42 852.03 717.45 819.2 709.04 821.59 689.8 821.93 680.88 823.23 687.26 814.59 678.9 797.18 677.37 758.49 662.7 759.57 662.6 752.51 655.84 751.45 656.03 754.96 640.21 753.9 637.64 771.43 627.02 769.73 614.89 773.42 605.4 769.73 592.74 748.1 590.61 737.1 586.38 734.63 540.8 733.81 519.96 740.94" style=";cursor:pointer;fill:url(#grad_48);stroke:#000;stroke-width:1px"/>
+    </a></g>
+  <g>
+    <a xlink:href="https://africaatual.com.br/?s=&amp;lt;cambinda&amp;gt;" data-name="&amp;lt;cambinda&amp;gt;"><title>&amp;lt;cambinda&amp;gt;</title><polygon id="_Cambinda_" data-name="&amp;lt;Cambinda&amp;gt;" class="cls-31" points="530.95 714.91 526.8 710.65 522.45 716.6 512.56 721.2 518.46 735.01 523.64 730.69 525.22 723.31 526.27 718.03 530.95 714.91" style=";cursor:pointer;fill:url(#grad_49);stroke:#000;stroke-width:1px"/>
+    </a></g>
+  <g>
+    <a xlink:href="https://africaatual.com.br/?s=&amp;lt;sudão%20Do%20Sul&amp;gt;" data-name="&amp;lt;sudão Do Sul&amp;gt;"><title>&amp;lt;sudão Do Sul&amp;gt;</title><path id="_Sudão_do_Sul_" data-name="&amp;lt;Sudão do Sul&amp;gt;" class="cls-21" d="M931.11,558.18l-14.32-.99v-11.64s-11.25-4.12-11.25-4.12l-8.14-18.59-11.68-9.34c2.18-3.49-3.54-6.37-6.45-9.46-3.95.89-7.91.08-11.86-2.04l3.48-4.18-.21-5.38,10.26.19c2.24-1.41,4.72-1.95,6.36-5.55l-.29-30.16,4.03-6.34-4.2,6.23.25,20.41h-.03l-7.72,2.84v-11.78l-4.47-8.5-7.47-2.84-6.03-33.53-6.5-2.62v5.69h-11.44l5.94,4.44,1,13.88-17.16,22-16.16-10.62-10.69,3.94v5.69l-9.34,3-.16-5.84-20.44-.66v7.38h-19.56l-6.5.62-4.5-8.62h-13.5l-14.53,28.44h0s0,0,0,0c4.88,7.91,8.69,6.02,13.07,5.81l5.16,4.99c.87,10.36,12.81,13.34,19.55,19.79l6.72,13.73c13.02,3.07,12.33,8.83,14.06,13.71h.11c2.59,2.2,5.26,4.56,7.85,8.06,1.2.45.51,2.04.81,2.84,1.04,2.72,9.81,5.22,11.94.46,3.96.54,7.77,2.53,11.91,1.24,1.28-1.09,2.13-2.9,3.97-3.07l20.53,17.41v-.23s0,0,0,0l3.3-2.5c13.28,3.39,27.12,1.45,40.97-.48l8.29-6.86c.07.04.14.09.21.13l7.82-6.84,22.81-1.03,14.19,1.22c4.86,2.51,7.45,2.6,20.32,13.33l8.76,1.32c.08-.1.16-.2.24-.3l-9.12-1.42c-5.83-4.95-12.26-9.54-20.23-13.2Z" style=";cursor:pointer;fill:url(#grad_47);stroke:#000;stroke-width:1px"/>
+    </a></g>
+<script>
+(function(){
+  function placeLabels(){
+    var svg = document.documentElement || document.querySelector('svg');
+    var links = svg.querySelectorAll('a[data-name]');
+    // remove previous labels
+    svg.querySelectorAll('text.country-label').forEach(function(n){ n.parentNode.removeChild(n); });
+    links.forEach(function(link){
+      var name = link.getAttribute('data-name') || '';
+      var shp = link.querySelector('path, polygon, polyline');
+      if(!shp) return;
+      var bb = shp.getBBox();
+      var tx = bb.x + bb.width/2;
+      var ty = bb.y + bb.height/2;
+      var t = document.createElementNS('http://www.w3.org/2000/svg','text');
+      t.setAttribute('class','country-label');
+      t.setAttribute('text-anchor','middle');
+      t.setAttribute('x', tx);
+      t.setAttribute('y', ty);
+      t.textContent = name;
+      if(bb.height &gt; bb.width*1.6){ t.setAttribute('y', bb.y + bb.height*0.45); }
+      svg.appendChild(t);
+    });
+  }
+  if (document.readyState === 'complete') placeLabels();
+  else window.addEventListener('load', placeLabels);
+  window.addEventListener('resize', placeLabels);
+})();
+</script></svg>
